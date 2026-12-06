@@ -1,0 +1,7 @@
+*.db
+/users.csv
+/transactions.csv
+/experiment.csv
+/duka_sales.csv
+.ipynb_checkpoints/
+__pycache__/
